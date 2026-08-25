@@ -18,7 +18,7 @@ GitHub Copilot · Windsurf · Antigravity · Cline · Zed · Aider · any agent 
 [![Skills](https://img.shields.io/badge/dynamic/json?label=Skills&query=%24.count.skills&url=https%3A%2F%2Famey-thakur.github.io%2FAI-SKILLS%2Findex.json&color=97620c)](skills/)
 [![Prompts](https://img.shields.io/badge/dynamic/json?label=Prompts&query=%24.count.prompts&url=https%3A%2F%2Famey-thakur.github.io%2FAI-SKILLS%2Findex.json&color=97620c)](prompts/)
 [![License](https://img.shields.io/badge/License-MIT-lightgrey)](LICENSE)
-[![Author](https://img.shields.io/badge/Author-Amey_Thakur-7d510a)](https://github.com/Amey-Thakur)
+[![Author](https://img.shields.io/badge/Author-Amey_Thakur-0969DA)](https://github.com/Amey-Thakur)
 
 </div>
 
