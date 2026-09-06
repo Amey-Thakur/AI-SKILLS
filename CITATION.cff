@@ -27,3 +27,7 @@ keywords:
   - prompt-engineering
   - llm
   - developer-tools
+identifiers:
+  - type: other
+    value: "2026-07-18"
+    description: "Date this repository was created on GitHub."
